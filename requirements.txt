@@ -1,6 +1,8 @@
 streamlit==1.28.0
+numpy>=1.26.0
+Pillow>=10.1.0
 pytesseract==0.3.10
-Pillow==10.1.0
-opencv-python-headless==4.8.1.78
-numpy==1.24.3
-pandas==2.0.3
+rich>=14.2.0
+markdown-it-py>=4.0.0
+mdurl>=0.1.2
+pygments>=2.19.2
